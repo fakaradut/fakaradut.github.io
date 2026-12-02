@@ -845,7 +845,7 @@
   /* ---------- Fluffytail and Petiverse: the App Store date, then the App Store button ---------- */
   // Midnight of release day where the visitor is. `preorder`: Apple shows the pre-order page (an approved version put
   // up for pre-order), so the button shows before the day too. Neither is on Google Play yet: no Play button.
-  const RELEASES = { ft: { at: new Date(2026, 11, 17), preorder: false }, pv: { at: new Date(2027, 0, 14), preorder: false } };
+  const RELEASES = { ft: { at: new Date(2026, 11, 17), preorder: true }, pv: { at: new Date(2027, 0, 14), preorder: false } };
   function releases() {
     for (const [id, r] of Object.entries(RELEASES)) {
       const out = Date.now() >= r.at.getTime();
