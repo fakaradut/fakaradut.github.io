@@ -5,12 +5,13 @@
 // Each page carries only its own words, already in the markup, so search engines and link previews read them first.
 // To change a word, edit content/i18n/<lang>.json (en.json for English) and run this; a new key goes into every file.
 // It also writes the Fluffytail privacy and support pages (English and Turkish) from content/fluffytail.mjs, and
-// merges the Fluffytail game site's own sitemap (fluffytail/sitemap-0.xml, 34 languages, built by sincap/web) into
+// writes the press kit (/press/, content/press.mjs), and merges the Fluffytail game site's own sitemap (fluffytail/sitemap-0.xml, 34 languages, built by sincap/web) into
 // sitemap.xml, and Petiverse's sitemap (petiverse/sitemap.xml, built by pet-care/site/build.mjs --deploy).
 // Run it after sincap/web/scripts/deploy-local.sh has copied the game site in.
 import fs from 'node:fs';
 import { writeFluffytail } from './content/fluffytail.mjs';
 import { langMenu } from './content/lang-menu.mjs';
+import { writePress } from './content/press.mjs';
 
 const SITE = 'https://moonarcworks.com';
 // The apps' languages, in the order and with the names of the shared language menu (as on the Fluffytail site).
@@ -120,12 +121,13 @@ for (const [code] of LANGS) {
 }
 
 const fluffytail = writeFluffytail();
+const press = writePress();
 
 const today = new Date().toISOString().slice(0, 10);
 const alt = (a) => Object.entries(a).map(([l, href]) => `<xhtml:link rel="alternate" hreflang="${l}" href="${href}"/>`).join('') +
   `<xhtml:link rel="alternate" hreflang="x-default" href="${a.en}"/>`;
 const home = Object.fromEntries(LANGS.map(([c]) => [c, `${SITE}/${dir(c)}`]));
-const urls = [...LANGS.map(([c]) => [home[c], home]), ...fluffytail];
+const urls = [...LANGS.map(([c]) => [home[c], home]), ...fluffytail, ...press];
 const entries = urls.map(([loc, a]) => `  <url><loc>${loc}</loc><lastmod>${today}</lastmod>${alt(a)}</url>`);
 // The game site's pages, with their hreflang links to all 34 languages.
 const gameMap = 'fluffytail/sitemap-0.xml';
@@ -144,4 +146,4 @@ ${entries.join('\n')}
 </urlset>
 `,
 );
-console.log(`Wrote ${LANGS.length} studio pages, ${fluffytail.length} Fluffytail legal pages, the /tr/fluffytail/ redirect and sitemap.xml (${entries.length} URLs, ${game.length} from the game site, ${pet.length} from Petiverse)`);
+console.log(`Wrote ${LANGS.length} studio pages, ${fluffytail.length} Fluffytail legal pages, ${press.length} press kit pages, the /tr/fluffytail/ redirect and sitemap.xml (${entries.length} URLs, ${game.length} from the game site, ${pet.length} from Petiverse)`);
