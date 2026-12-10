@@ -11,6 +11,7 @@
 import fs from 'node:fs';
 import { writeFluffytail } from './content/fluffytail.mjs';
 import { langMenu } from './content/lang-menu.mjs';
+import { writeAbout } from './content/about.mjs';
 import { writePress } from './content/press.mjs';
 
 const SITE = 'https://moonarcworks.com';
@@ -122,12 +123,13 @@ for (const [code] of LANGS) {
 
 const fluffytail = writeFluffytail();
 const press = writePress();
+const about = writeAbout();
 
 const today = new Date().toISOString().slice(0, 10);
 const alt = (a) => Object.entries(a).map(([l, href]) => `<xhtml:link rel="alternate" hreflang="${l}" href="${href}"/>`).join('') +
   `<xhtml:link rel="alternate" hreflang="x-default" href="${a.en}"/>`;
 const home = Object.fromEntries(LANGS.map(([c]) => [c, `${SITE}/${dir(c)}`]));
-const urls = [...LANGS.map(([c]) => [home[c], home]), ...fluffytail, ...press];
+const urls = [...LANGS.map(([c]) => [home[c], home]), ...fluffytail, ...press, ...about];
 const entries = urls.map(([loc, a]) => `  <url><loc>${loc}</loc><lastmod>${today}</lastmod>${alt(a)}</url>`);
 // The game site's pages, with their hreflang links to all 34 languages.
 const gameMap = 'fluffytail/sitemap-0.xml';

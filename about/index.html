@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Moon Arc Works and how we write our guides | Moon Arc Works</title>
+<meta name="description" content="Who makes AirAgain, Petiverse and Fluffytail, which sources our health guides follow, how we keep them current and how to report a mistake.">
+<meta name="theme-color" content="#070B1C">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://moonarcworks.com/about/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://moonarcworks.com/about/">
+<meta property="og:title" content="About Moon Arc Works and how we write our guides">
+<meta property="og:description" content="Who makes AirAgain, Petiverse and Fluffytail, which sources our health guides follow, how we keep them current and how to report a mistake.">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Moon Arc Works">
+<meta property="og:image" content="https://moonarcworks.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"AboutPage","name":"About Moon Arc Works and how we write our guides","url":"https://moonarcworks.com/about/","inLanguage":"en","about":{"@id":"https://moonarcworks.com/#org"},"publisher":{"@id":"https://moonarcworks.com/#org"}}</script>
+<style>
+  @font-face { font-family: Sora; font-weight: 400; src: url(/assets/Sora-400.ttf) format('truetype'); font-display: swap; }
+  @font-face { font-family: Sora; font-weight: 600; src: url(/assets/Sora-600.ttf) format('truetype'); font-display: swap; }
+  @font-face { font-family: Serif; font-style: italic; src: url(/assets/InstrumentSerif-Italic.woff2) format('woff2'); font-display: swap; }
+  :root { --night: #070B1C; --night-2: #11183A; --ink: #EEF1FA; --muted: #A3ADCC; --line: rgba(238, 241, 250, .12);
+    --gold: #F4C36A; --gold-light: #FFE7B3; --gold-dark: #E39E3C; --card: rgba(255, 255, 255, .035); }
+  * { box-sizing: border-box; margin: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { background: var(--night); color: var(--ink); font: 400 17px/1.65 Sora, system-ui, sans-serif; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+  body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    background: radial-gradient(60vw 45vw at 90% 0%, rgba(244, 195, 106, .09), transparent 65%),
+      radial-gradient(60vw 50vw at 0% 30%, rgba(84, 104, 220, .15), transparent 65%),
+      radial-gradient(50vw 40vw at 50% 110%, rgba(150, 90, 200, .10), transparent 65%); }
+  a { color: var(--gold-light); text-underline-offset: 3px; }
+  a:hover { color: #fff; }
+  :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
+  ::selection { background: var(--gold); color: var(--night); }
+  .serif { font-family: Serif, Georgia, serif; font-style: italic; font-weight: 400; letter-spacing: -.5px; }
+  .skip { position: absolute; left: 16px; top: -60px; background: var(--gold-light); color: var(--night); padding: 10px 16px; border-radius: 999px; font-weight: 600; z-index: 10; }
+  .skip:focus { top: 12px; }
+  .wrap { max-width: 1000px; margin: 0 auto; padding-inline: clamp(16px, 4vw, 24px); }
+  .doc { max-width: 760px; }
+
+  header { border-bottom: 1px solid var(--line); background: rgba(7, 11, 28, .6); }
+  header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; padding-block: 14px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 16px; color: var(--ink); text-decoration: none; }
+  .brand svg { width: 26px; height: 26px; }
+  header nav { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; font-size: 14px; }
+  header nav a { padding: 8px 12px; border-radius: 999px; color: var(--muted); text-decoration: none; }
+  header nav a:hover { color: var(--ink); background: rgba(255, 255, 255, .06); }
+  header nav a[aria-current="page"] { color: var(--ink); background: rgba(255, 255, 255, .08); }
+  .lm { --lm-bg: var(--night-2); --lm-btn: rgba(255, 255, 255, .06); --lm-fg: var(--ink); --lm-muted: var(--muted); --lm-line: var(--line);
+    --lm-hover: rgba(255, 255, 255, .08); --lm-on: rgba(244, 195, 106, .16); --lm-on-fg: var(--gold-light); --lm-field: rgba(0, 0, 0, .25); --lm-shadow: rgba(0, 0, 0, .6); margin-inline-start: 4px; }
+
+  main { padding-block: 56px 80px; }
+  .kicker { font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); margin-bottom: 14px; }
+  h1 { font-weight: 600; font-size: clamp(34px, 6vw, 60px); line-height: 1.05; letter-spacing: -1.5px; }
+  h1 .serif { color: var(--gold-light); font-size: 1.08em; }
+  h2 { font-weight: 600; font-size: clamp(24px, 3.4vw, 32px); line-height: 1.2; letter-spacing: -.5px; margin: 48px 0 14px; }
+  h3 { font-weight: 600; font-size: 19px; margin: 26px 0 6px; }
+  p, ul, ol { margin-top: 12px; }
+  ul, ol { padding-left: 1.3em; }
+  li + li { margin-top: 6px; }
+  .lead { margin-top: 18px; color: var(--muted); font-size: clamp(17px, 2vw, 20px); max-width: 34em; }
+  .muted { color: var(--muted); }
+  .updated { margin-top: 10px; color: var(--muted); font-size: 15px; }
+  .box { margin-top: 28px; padding: 22px 24px; border: 1px solid var(--line); border-radius: 22px; background: var(--card); }
+  .box h2 { margin-top: 0; font-size: 21px; }
+  .box ul { margin-top: 8px; }
+
+  .btn { display: inline-flex; align-items: center; gap: 10px; min-height: 50px; padding: 0 24px; border-radius: 999px; font-weight: 600; font-size: 15px; text-decoration: none; }
+  .btn svg { width: 18px; height: 18px; fill: currentColor; flex: none; }
+  .btn-gold { background: linear-gradient(100deg, var(--gold-light), var(--gold-dark)); color: var(--night); }
+  .btn-gold:hover { color: var(--night); filter: brightness(1.06); }
+  .btn-ghost { border: 1px solid var(--line); background: rgba(255, 255, 255, .04); color: var(--ink); }
+  .btn-ghost:hover { border-color: rgba(238, 241, 250, .35); color: var(--ink); }
+  .actions { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px; }
+  .soon { cursor: default; }
+  .soon small { font-weight: 400; color: var(--muted); font-size: 13px; }
+
+  .kicker { display: flex; align-items: center; gap: 12px; }
+  .kicker-icon { width: 40px; height: 40px; border-radius: 10px; flex: none; }
+
+  /* Support page */
+  details { border: 1px solid var(--line); border-radius: 18px; background: var(--card); margin-top: 12px; }
+  summary { cursor: pointer; padding: 16px 20px; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; color: var(--gold); font-size: 22px; line-height: 1; flex: none; }
+  details[open] summary::after { content: "–"; }
+  details > div { padding: 0 20px 18px; color: #D3D8EA; }
+  details > div > :first-child { margin-top: 0; }
+  .langs { font-size: 15px; color: var(--muted); }
+
+  footer { border-top: 1px solid var(--line); padding: 26px 0 36px; font-size: 14px; color: var(--muted); }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 12px 26px; justify-content: space-between; }
+  footer nav { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+  footer a { color: var(--muted); text-decoration: none; }
+  footer a:hover { color: var(--ink); }
+
+  @media (max-width: 640px) {
+    main { padding-block: 36px 60px; }
+    .btn { width: 100%; justify-content: center; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Moon Arc Works home"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE7B3"/><stop offset="1" stop-color="#E39E3C"/></linearGradient></defs><path transform="translate(3 -2.3)" d="M41.723 16.552 A36 36 0 1 0 82.071 63.625 A31 31 0 0 1 41.723 16.552 Z" fill="url(#g)"/></svg>Moon Arc Works</a>
+  </div>
+</header>
+<main id="main" class="wrap">
+<p class="kicker">About</p>
+<h1>About Moon Arc Works <span class="serif">and how we write our guides</span></h1>
+<p class="lead">Moon Arc Works is a small independent studio in Türkiye. We make AirAgain, a quit smoking and vaping companion; Petiverse, a pet health record with a vet finder and a lost-pet kit; and Fluffytail, a 3D adventure game for children aged 6 to 8.</p>
+<div class="doc text">
+<h2>What our apps do</h2>
+<p>Our apps need no account, and what you enter stays on your phone unless you choose to share it, back it up or send a question to Petiverse's assistant. AirAgain and Petiverse help you keep track and find information; they do not diagnose, prescribe or replace a doctor or a vet.</p>
+<h2>How we write the health guides</h2>
+<p>The studio writes the guides on our sites: quitting smoking and vaping, pet first aid, vaccine schedules and foods and plants that are dangerous for pets. Each guide follows public guidance from the health and veterinary organisations below, and lists the pages it is based on at the bottom.</p>
+<p>We keep to what these sources say. Where they disagree or are unsure, we say so instead of picking a side, and we point to a doctor, a vet or a poison helpline whenever someone may be in danger.</p>
+<h3>Quitting smoking and vaping (AirAgain)</h3>
+<ul><li><a href="https://www.who.int/news-room/questions-and-answers/item/tobacco-health-benefits-of-smoking-cessation" rel="noopener">World Health Organization (WHO)</a></li><li><a href="https://smokefree.gov/" rel="noopener">Smokefree.gov (U.S. National Cancer Institute)</a></li></ul>
+<h3>Pet health, first aid and poisons (Petiverse)</h3>
+<ul><li><a href="https://wsava.org/" rel="noopener">World Small Animal Veterinary Association (WSAVA) vaccination guidelines</a></li><li><a href="https://www.aspca.org/pet-care/aspca-poison-control" rel="noopener">ASPCA Animal Poison Control</a></li><li><a href="https://www.petpoisonhelpline.com/" rel="noopener">Pet Poison Helpline</a></li><li><a href="https://www.msdvetmanual.com/" rel="noopener">MSD Veterinary Manual</a></li><li><a href="https://www.rspca.org.uk/" rel="noopener">RSPCA</a></li></ul>
+<h2>How we keep them current</h2>
+<p>Every guide shows the date it was last updated. When we update a guide, we check its facts against the sources again and make sure every source link still works. Translations follow the same text as the original page.</p>
+<h2>Not medical or veterinary advice</h2>
+<p>Our guides are general information. If you or your pet may be ill, hurt or poisoned, call a doctor, a vet or an emergency service straight away.</p>
+<h2>Found a mistake?</h2>
+<p>Write to <a href="mailto:support@moonarcworks.com">support@moonarcworks.com</a>. We correct errors and update the date on the page.</p>
+</div>
+<div class="box">
+<h2>Contact</h2>
+<p>Moon Arc Works · <a href="mailto:support@moonarcworks.com">support@moonarcworks.com</a> · <a href="/press/">Press kit</a></p>
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Moon Arc Works</span>
+    <nav aria-label="Footer"><a href="/">Moon Arc Works</a><a href="/press/">Press kit</a><a href="/about/" aria-current="page">About</a><a href="mailto:support@moonarcworks.com">Contact</a></nav>
+  </div>
+</footer>
+</body>
+</html>

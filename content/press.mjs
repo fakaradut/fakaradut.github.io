@@ -222,7 +222,7 @@ ${body}
 <footer>
   <div class="wrap">
     <span>© 2026 Moon Arc Works</span>
-    <nav aria-label="Footer"><a href="/">Moon Arc Works</a><a href="/press/">Press kit</a><a href="mailto:${MAIL}">Contact</a></nav>
+    <nav aria-label="Footer"><a href="/">Moon Arc Works</a><a href="/press/">Press kit</a><a href="/about/">About</a><a href="mailto:${MAIL}">Contact</a></nav>
   </div>
 </footer>
 </body>
