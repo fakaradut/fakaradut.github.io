@@ -8,6 +8,7 @@
 // writes the press kit (/press/, content/press.mjs), and merges the Fluffytail game site's own sitemap (fluffytail/sitemap-0.xml, 34 languages, built by sincap/web) into
 // sitemap.xml, and Petiverse's sitemap (petiverse/sitemap.xml, built by pet-care/site/build.mjs --deploy).
 // Run it after sincap/web/scripts/deploy-local.sh has copied the game site in.
+import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import { writeFluffytail } from './content/fluffytail.mjs';
 import { langMenu } from './content/lang-menu.mjs';
@@ -125,17 +126,27 @@ const fluffytail = writeFluffytail();
 const press = writePress();
 const about = writeAbout();
 
+// lastmod: a page keeps the date the last commit's sitemap.xml (what is live) gives it while its file is the same as in
+// that commit; a changed or new page gets today. Google uses lastmod only while it stays accurate.
 const today = new Date().toISOString().slice(0, 10);
+const gitText = (...args) => execFileSync('git', args, { encoding: 'utf8', maxBuffer: 1 << 28 });
+const git = (...args) => gitText(...args).split('\n').filter(Boolean);
+const before = new Map([...gitText('show', 'HEAD:sitemap.xml').matchAll(/<loc>([^<]+)<\/loc><lastmod>([^<]+)<\/lastmod>/g)].map(([, loc, d]) => [loc, d]));
+const changed = new Set([...git('diff', '--name-only', 'HEAD'), ...git('ls-files', '--others', '--exclude-standard')]);
+const lastmod = (loc) => {
+  const file = loc.slice(SITE.length + 1) + (loc.endsWith('/') ? 'index.html' : '');
+  return (!changed.has(file) && fs.existsSync(file) && before.get(loc)) || today;
+};
 const alt = (a) => Object.entries(a).map(([l, href]) => `<xhtml:link rel="alternate" hreflang="${l}" href="${href}"/>`).join('') +
   `<xhtml:link rel="alternate" hreflang="x-default" href="${a.en}"/>`;
 const home = Object.fromEntries(LANGS.map(([c]) => [c, `${SITE}/${dir(c)}`]));
 const urls = [...LANGS.map(([c]) => [home[c], home]), ...fluffytail, ...press, ...about];
-const entries = urls.map(([loc, a]) => `  <url><loc>${loc}</loc><lastmod>${today}</lastmod>${alt(a)}</url>`);
+const entries = urls.map(([loc, a]) => `  <url><loc>${loc}</loc><lastmod>${lastmod(loc)}</lastmod>${alt(a)}</url>`);
 // The game site's pages, with their hreflang links to all 34 languages.
 const gameMap = 'fluffytail/sitemap-0.xml';
 const game = fs.existsSync(gameMap) ? fs.readFileSync(gameMap, 'utf8').match(/<url>[\s\S]*?<\/url>/g) ?? [] : [];
 if (!game.length) console.warn(`No ${gameMap}: run sincap/web/scripts/deploy-local.sh first to add the game pages.`);
-for (const u of game) entries.push(`  ${u.replace('</loc>', `</loc><lastmod>${today}</lastmod>`)}`);
+for (const u of game) entries.push(`  ${u.replace(/<loc>([^<]+)<\/loc>/, (m, loc) => `${m}<lastmod>${lastmod(loc)}</lastmod>`)}`);
 // Petiverse's pages (34 languages as they arrive, with hreflang), built by pet-care/site/build.mjs --deploy.
 const petMap = 'petiverse/sitemap.xml';
 const pet = fs.existsSync(petMap) ? fs.readFileSync(petMap, 'utf8').match(/<url>[\s\S]*?<\/url>/g) ?? [] : [];
