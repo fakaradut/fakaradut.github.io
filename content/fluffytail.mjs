@@ -215,7 +215,7 @@ const privacyBody = {
   <p>Since the game collects no personal data, there is no consent to give or take back. If you have ever e-mailed us, you can ask us to delete those messages at any time (see below).</p>
 
   <h2>Purchases</h2>
-  <p>The first two chapters are free. One optional, one-time purchase, the Full Adventure, unlocks the rest. It is made through Apple's App Store or Google Play, and buying or restoring it first asks a grown-up question. Apple or Google handle the payment under their own privacy policies (<a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://policies.google.com/privacy">Google</a>). We never see your name, account, card or any other payment details; the game only learns from the store on the device whether the Full Adventure has been bought. Apple and Google send us sales reports that do not identify you.</p>
+  <p>The first two chapters can be played without buying. One optional, one-time purchase, the Full Adventure, unlocks the rest. It is made through Apple's App Store or Google Play, and buying or restoring it first asks a grown-up question. Apple or Google handle the payment under their own privacy policies (<a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://policies.google.com/privacy">Google</a>). We never see your name, account, card or any other payment details; the game only learns from the store on the device whether the Full Adventure has been bought. Apple and Google send us sales reports that do not identify you.</p>
 
   <h2>Third parties</h2>
   <p>We do not share, sell or rent any data, and no third party receives data about you or your child from the game. The game is built with the open-source Godot engine and an open-source purchase library that only talks to the App Store or Google Play on the device; neither sends anything to us. What the store receives when you buy or restore is covered by Apple's or Google's own privacy policy. Should this ever change, any partner would have to protect data at least as well as this policy and the Apple and Google rules for children's apps require, and we would update this policy and the store privacy labels first.</p>
@@ -289,7 +289,7 @@ const privacyBody = {
   <p>Oyun kişisel veri toplamadığı için verilecek ya da geri alınacak bir onay yoktur. Bize daha önce e-posta yazdıysan, bu mesajların silinmesini istediğin zaman isteyebilirsin (aşağıya bak).</p>
 
   <h2>Satın almalar</h2>
-  <p>İlk iki bölüm ücretsizdir. İsteğe bağlı, tek seferlik bir satın alma olan Tam Macera geri kalanını açar. Satın alma Apple'ın App Store'u ya da Google Play üzerinden yapılır; satın almadan ya da geri yüklemeden önce bir ebeveyn sorusu çıkar. Ödemeyi Apple ya da Google kendi gizlilik politikalarına göre işler (<a href="https://www.apple.com/tr/legal/privacy/">Apple</a>, <a href="https://policies.google.com/privacy?hl=tr">Google</a>). Adını, hesabını, kartını ya da başka bir ödeme bilgisini hiçbir zaman görmeyiz; oyun yalnızca cihazdaki mağazadan Tam Macera'nın alınıp alınmadığını öğrenir. Apple ve Google bize kim olduğunu göstermeyen satış raporları gönderir.</p>
+  <p>İlk iki bölüm satın almadan oynanır. İsteğe bağlı, tek seferlik bir satın alma olan Tam Macera geri kalanını açar. Satın alma Apple'ın App Store'u ya da Google Play üzerinden yapılır; satın almadan ya da geri yüklemeden önce bir ebeveyn sorusu çıkar. Ödemeyi Apple ya da Google kendi gizlilik politikalarına göre işler (<a href="https://www.apple.com/tr/legal/privacy/">Apple</a>, <a href="https://policies.google.com/privacy?hl=tr">Google</a>). Adını, hesabını, kartını ya da başka bir ödeme bilgisini hiçbir zaman görmeyiz; oyun yalnızca cihazdaki mağazadan Tam Macera'nın alınıp alınmadığını öğrenir. Apple ve Google bize kim olduğunu göstermeyen satış raporları gönderir.</p>
 
   <h2>Üçüncü taraflar</h2>
   <p>Hiçbir veriyi paylaşmayız, satmayız ya da kiralamayız; oyundan hiçbir üçüncü tarafa senin ya da çocuğunun hakkında veri gitmez. Oyun açık kaynaklı Godot motoruyla ve yalnızca cihazdaki App Store ya da Google Play ile konuşan açık kaynaklı bir satın alma kütüphanesiyle yapılmıştır; ikisi de bize hiçbir şey göndermez. Satın alırken ya da geri yüklerken mağazaya gidenler Apple'ın ya da Google'ın kendi gizlilik politikasına tabidir. Bu bir gün değişirse, her iş ortağının verileri en az bu politikanın ve Apple ile Google'ın çocuk uygulamaları kurallarının istediği kadar koruması gerekir; önce bu politikayı ve mağazalardaki gizlilik bilgilerini güncelleriz.</p>
@@ -353,7 +353,7 @@ const supportBody = {
   <details>
     <summary>What does the Full Adventure include? Is there a subscription?</summary>
     <div>
-      <p>The first two chapters are free. One single, one-time purchase unlocks the Full Adventure: chapters 3 to 16, with the Winter Land, the island, the city and the Moon. There is no subscription and nothing else to buy. The price is shown in the store in your currency, and payment is charged to your Apple or Google account.</p>
+      <p>The first two chapters can be played without buying. One single, one-time purchase unlocks the Full Adventure: chapters 3 to 16, with the Winter Land, the island, the city and the Moon. There is no subscription and nothing else to buy. The price is shown in the store in your currency, and payment is charged to your Apple or Google account.</p>
     </div>
   </details>
 
@@ -469,7 +469,7 @@ const supportBody = {
   <details>
     <summary>Tam Macera'da neler var? Abonelik var mı?</summary>
     <div>
-      <p>İlk iki bölüm ücretsiz. Tek seferlik tek bir satın alma Tam Macera'yı açar: Kış Diyarı, ada, şehir ve Ay'la birlikte 3-16. bölümler. Abonelik yok, başka satın alınacak bir şey yok. Fiyat mağazada kendi para biriminle görünür; ödeme Apple ya da Google hesabından alınır.</p>
+      <p>İlk iki bölüm satın almadan oynanır. Tek seferlik tek bir satın alma Tam Macera'yı açar: Kış Diyarı, ada, şehir ve Ay'la birlikte 3-16. bölümler. Abonelik yok, başka satın alınacak bir şey yok. Fiyat mağazada kendi para biriminle görünür; ödeme Apple ya da Google hesabından alınır.</p>
     </div>
   </details>
 

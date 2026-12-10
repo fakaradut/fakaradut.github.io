@@ -4,7 +4,7 @@
 
 ## AirAgain: quit smoking and vaping
 
-AirAgain helps people quit cigarettes and vapes: a smoke-free counter, money saved at real pack prices for 101 countries, a 30-day quit plan, a 3-minute craving rescue, a health recovery timeline and badges. Version 1.1.0 adds a quit day chosen ahead with a countdown and preparation steps, gradual quitting (a daily limit that drops a little every day, down to zero), and, with Plus, resting heart rate and daily steps since quitting from Apple Health or Health Connect. It needs no account (data stays on the phone) and is free with ads; AirAgain Plus removes ads and opens the full 30-day program.
+AirAgain helps people quit cigarettes and vapes: a smoke-free counter, money saved at real pack prices for 101 countries, a 30-day quit plan, a 3-minute craving rescue, a health recovery timeline and badges. Version 1.1.0 adds a quit day chosen ahead with a countdown and preparation steps, gradual quitting (a daily limit that drops a little every day, down to zero), and, with Plus, resting heart rate and daily steps since quitting from Apple Health or Health Connect. It needs no account (data stays on the phone) and is ad-supported; AirAgain Plus removes ads and opens the full 30-day program.
 
 - [AirAgain (English)](https://moonarcworks.com/airagain/en/): the app, the savings calculator and FAQ
 - [AirAgain in all 34 languages](https://moonarcworks.com/airagain/): pick a language
@@ -26,11 +26,11 @@ The typical price of a pack of 20 cigarettes in 101 countries, and what a pack o
 
 - [Cigarette prices by country](https://moonarcworks.com/airagain/en/cost-of-smoking/)
 - Country pages follow the pattern https://moonarcworks.com/airagain/en/cost-of-smoking/<country>/ (for example [Germany](https://moonarcworks.com/airagain/en/cost-of-smoking/germany/), [Japan](https://moonarcworks.com/airagain/en/cost-of-smoking/japan/), [Türkiye](https://moonarcworks.com/airagain/en/cost-of-smoking/turkiye/))
-- Price data, free to reuse under CC BY 4.0 (credit AirAgain by Moon Arc Works): [CSV](https://moonarcworks.com/airagain/data/cigarette-prices.csv), [JSON](https://moonarcworks.com/airagain/prices.json)
+- Price data, reusable under CC BY 4.0 (credit AirAgain by Moon Arc Works): [CSV](https://moonarcworks.com/airagain/data/cigarette-prices.csv), [JSON](https://moonarcworks.com/airagain/prices.json)
 
 ## Petiverse: pet health card, nearest vet and lost-pet kit
 
-Petiverse is a free app for cat and dog owners on iPhone and Android, in 34 languages. It keeps a pet's health card (vaccines with the next dates worked out and reminded, weight, expenses, documents, a PDF report for the vet), finds the nearest vets, pet shops, groomers and parks (24/7 clinics first in an emergency, with offline first-aid cards), checks symptoms (see a vet now, today, or watch at home; never a diagnosis or a dose), answers "is this food or plant toxic for my cat or dog?" offline, and has a lost-pet kit that is always free: a printable poster, a share message and a QR collar tag whose details live in the link, not on a server. No account; the data stays on the phone. An optional paid tier adds the PDF health report, sitter card and expense insights.
+Petiverse is an app for cat and dog owners on iPhone and Android, in 34 languages. It keeps a pet's health card (vaccines with the next dates worked out and reminded, weight, expenses, documents, a PDF report for the vet), finds the nearest vets, pet shops, groomers and parks (24/7 clinics first in an emergency, with offline first-aid cards), checks symptoms (see a vet now, today, or watch at home; never a diagnosis or a dose), answers "is this food or plant toxic for my cat or dog?" offline, and has a lost-pet kit that works without a subscription: a printable poster, a share message and a QR collar tag whose details live in the link, not on a server. No account; the data stays on the phone. An optional paid tier adds the PDF health report, sitter card and expense insights.
 
 - [Petiverse (English)](https://moonarcworks.com/petiverse/): the app, features and FAQ
 - [Petiverse (Türkçe)](https://moonarcworks.com/petiverse/tr/)
@@ -46,11 +46,11 @@ A reference of common foods, drinks and plants with separate answers for cats an
 ## Pet vaccines and the QR collar tag
 
 - [Puppy and kitten vaccination schedule](https://moonarcworks.com/petiverse/vaccine-schedule/): core and non-core vaccines, the 6-month booster and adult intervals for dogs and cats, based on the WSAVA 2024 guidelines
-- [Free QR pet tag](https://moonarcworks.com/petiverse/qr-tag/): a QR code for a pet's collar; a finder scans it with any phone camera, sees the pet's page and calls the owner. No app or account needed
+- [QR pet tag](https://moonarcworks.com/petiverse/qr-tag/): a QR code for a pet's collar; a finder scans it with any phone camera, sees the pet's page and calls the owner. No app or account needed
 
 ## Pet first aid and calculators
 
-Free pages in 34 languages, built from the app's own first-aid cards and formulas.
+Pages in 34 languages, built from the app's own first-aid cards and formulas.
 
 - [First aid for cats and dogs](https://moonarcworks.com/petiverse/first-aid/): the first steps on the way to the vet for poisoning, heatstroke, choking, bleeding, trouble breathing, seizures, a car accident or fall, and burns
 - [How much should I feed my dog or cat?](https://moonarcworks.com/petiverse/food-calculator/): daily calories (RER/MER method), dry food amount, meals per day and water by weight, age, neuter status and activity, with a chart by weight
@@ -58,7 +58,7 @@ Free pages in 34 languages, built from the app's own first-aid cards and formula
 
 ## Fluffytail: Squirrel Adventure
 
-A 3D platformer for kids aged 6 to 8 (Fluffytail: Sincap Macerası in Turkish): a little squirrel runs, climbs and glides through five worlds, all the way to the Moon, to bring little Peanut, stolen away by a fox, back home. No ads, no tracking, no accounts, no chat; it works offline and collects no personal data. The first two chapters are free; one optional purchase, behind a grown-up question, unlocks the Full Adventure. iPhone, iPad and Android, 39 languages. Coming soon.
+A 3D platformer for kids aged 6 to 8 (Fluffytail: Sincap Macerası in Turkish): a little squirrel runs, climbs and glides through five worlds, all the way to the Moon, to bring little Peanut, stolen away by a fox, back home. No ads, no tracking, no accounts, no chat; it works offline and collects no personal data. The first two chapters can be played without buying; one optional purchase, behind a grown-up question, unlocks the Full Adventure. iPhone, iPad and Android, 39 languages. Coming soon.
 
 - [Fluffytail (English)](https://moonarcworks.com/fluffytail/)
 - [Fluffytail: Sincap Macerası (Türkçe)](https://moonarcworks.com/fluffytail/tr/)
