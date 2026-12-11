@@ -4,7 +4,7 @@
 // English is index.html itself, rewritten in place; every other language goes to /<lang>/index.html (/zh-hans/ …).
 // Each page carries only its own words, already in the markup, so search engines and link previews read them first.
 // To change a word, edit content/i18n/<lang>.json (en.json for English) and run this; a new key goes into every file.
-// It also writes the Fluffytail privacy and support pages (English and Turkish) from content/fluffytail.mjs, and
+// It also writes the Fluffytail privacy, terms and support pages (English and Turkish) from content/fluffytail.mjs, and
 // writes the press kit (/press/, content/press.mjs), and merges the Fluffytail game site's own sitemap (fluffytail/sitemap-0.xml, 34 languages, built by sincap/web) into
 // sitemap.xml, and Petiverse's sitemap (petiverse/sitemap.xml, built by pet-care/site/build.mjs --deploy).
 // Run it after sincap/web/scripts/deploy-local.sh has copied the game site in.

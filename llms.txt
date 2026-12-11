@@ -1,6 +1,6 @@
 # Moon Arc Works
 
-> Moon Arc Works is an independent studio that makes mobile apps and games for iPhone and Android, each written for 34 languages. Its apps are AirAgain, a quit smoking and vaping app on the App Store and Google Play since 7 December 2026, and Petiverse, a pet health and safety app for cat and dog owners. Its first game, Fluffytail: Squirrel Adventure, a 3D platformer for kids aged 6 to 8, is coming soon.
+> Moon Arc Works is an independent studio that makes mobile apps and games for iPhone and Android, each written for 34 languages. Its apps are AirAgain, a quit smoking and vaping app on the App Store and Google Play since 7 December 2026, and Petiverse, a pet health and safety app for cat and dog owners. Its first game, Fluffytail: Squirrel Adventure, a 3D platformer for kids aged 6 to 8, is on the App Store for iPhone and iPad since 17 December 2026; the Android version is coming to Google Play.
 
 ## AirAgain: quit smoking and vaping
 
@@ -58,11 +58,12 @@ Pages in 34 languages, built from the app's own first-aid cards and formulas.
 
 ## Fluffytail: Squirrel Adventure
 
-A 3D platformer for kids aged 6 to 8 (Fluffytail: Sincap Macerası in Turkish): a little squirrel runs, climbs and glides through five worlds, all the way to the Moon, to bring little Peanut, stolen away by a fox, back home. No ads, no tracking, no accounts, no chat; it works offline and collects no personal data. The first two chapters can be played without buying; one optional purchase, behind a grown-up question, unlocks the Full Adventure. iPhone, iPad and Android, 39 languages. Coming soon.
+A 3D platformer for kids aged 6 to 8 (Fluffytail: Sincap Macerası in Turkish): a little squirrel runs, climbs and glides through five worlds, all the way to the Moon, to bring little Peanut, stolen away by a fox, back home. No ads, no tracking, no accounts, no chat; it works offline and collects no personal data. The first two chapters can be played without buying; one optional purchase, behind a grown-up question, unlocks the Full Adventure. On the App Store for iPhone and iPad since 17 December 2026; the Android version is coming to Google Play. 39 languages.
 
 - [Fluffytail (English)](https://moonarcworks.com/fluffytail/)
 - [Fluffytail: Sincap Macerası (Türkçe)](https://moonarcworks.com/fluffytail/tr/)
-- [Privacy policy](https://moonarcworks.com/fluffytail/privacy/)
+- [Fluffytail on the App Store](https://apps.apple.com/app/id6833829251)
+- [Privacy policy](https://moonarcworks.com/fluffytail/privacy/) · [Terms of use](https://moonarcworks.com/fluffytail/terms/)
 - [Support and FAQ for parents](https://moonarcworks.com/fluffytail/support/)
 
 ## Contact

@@ -118,7 +118,7 @@ contact a vet right away.`,
     stores: [['App Store (pre-order)', 'https://apps.apple.com/app/id6833829251']],
     video: 'https://www.youtube.com/watch?v=0Ahu6HM9Otw',
     facts: [
-      ['Release', '17 December 2026 on iPhone and iPad (pre-order open); Android to follow'],
+      ['Release', '17 December 2026 on iPhone and iPad; Android to follow'],
       ['Price', 'The first two chapters can be played without paying; one purchase unlocks the Full Adventure. No subscription, no ads'],
       ['Languages', '39'],
       ['Age', '6 to 8'],
