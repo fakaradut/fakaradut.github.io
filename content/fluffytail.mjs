@@ -14,7 +14,7 @@ import { langMenu } from './lang-menu.mjs';
 
 const SITE = 'https://moonarcworks.com';
 const MAIL = 'support@moonarcworks.com';
-const UPDATED = { en: '27 November 2026', tr: '27 Kasım 2026', iso: '2026-11-27' };
+const UPDATED = { en: '11 December 2026', tr: '11 Aralık 2026', iso: '2026-12-11' };
 
 // The 39 languages of the game, each in its own words (the same list as the game's language picker).
 const LANGS = [
@@ -193,7 +193,7 @@ const privacyBody = {
     <li>has no accounts, no sign-in, no chat, no friends list, no leaderboards and no way to share anything with other players;</li>
     <li>shows no ads and contains no advertising, analytics, crash-reporting, social-media or tracking software (SDKs) from anyone;</li>
     <li>does not read the advertising identifier (IDFA or Android advertising ID) or any other device identifier;</li>
-    <li>sends nothing to us or to anyone else, and has no servers of ours to talk to. The only time it goes online is when you buy or restore the Full Adventure: then the App Store or Google Play handles the purchase on your device. On Android, the internet permission in the store listing is there for that purchase only.</li>
+    <li>sends nothing to us or to anyone else, and has no servers of ours to talk to. Its only connection is to the App Store or Google Play on the device, for the Full Adventure purchase: when the game starts, to check whether the Full Adventure has been bought and to show its price in your currency, and when you buy or restore it. Without a connection the game plays just the same. On Android, the internet permission in the store listing is there for these purchase checks only.</li>
   </ul>
 
   <h2>What stays on your device</h2>
@@ -267,7 +267,7 @@ const privacyBody = {
     <li>hesap, giriş, sohbet, arkadaş listesi, skor tablosu ya da başka oyuncularla bir şey paylaşma yolu yoktur;</li>
     <li>reklam göstermez; hiçbir şirketin reklam, analiz, hata raporlama, sosyal medya ya da takip yazılımını (SDK) içermez;</li>
     <li>reklam kimliğini (IDFA ya da Android reklam kimliği) veya başka bir cihaz kimliğini okumaz;</li>
-    <li>ne bize ne de başka birine bir şey gönderir; konuşacağı bir sunucumuz da yoktur. İnternete yalnızca Tam Macera'yı satın aldığında ya da geri yüklediğinde çıkar: o zaman satın almayı cihazda App Store veya Google Play yapar. Android'de mağaza sayfasında görünen internet izni yalnızca bu satın alma içindir.</li>
+    <li>ne bize ne de başka birine bir şey gönderir; konuşacağı bir sunucumuz da yoktur. Tek bağlantısı, Tam Macera satın alması için cihazdaki App Store ya da Google Play'ledir: oyun açılırken Tam Macera'nın alınıp alınmadığına bakmak ve fiyatını senin para biriminde göstermek için, bir de Tam Macera'yı satın aldığında ya da geri yüklediğinde. Bağlantı yoksa oyun aynen oynanır. Android'de mağaza sayfasında görünen internet izni yalnızca bu satın alma kontrolleri içindir.</li>
   </ul>
 
   <h2>Cihazında kalanlar</h2>
