@@ -1,8 +1,10 @@
-// Fluffytail: Squirrel Adventure – its privacy policy, terms of use and support page, in English and Turkish.
-// build.mjs calls writeFluffytail() and writes:
-//   fluffytail/privacy/index.html  tr/fluffytail/privacy/index.html
-//   fluffytail/terms/index.html    tr/fluffytail/terms/index.html
-//   fluffytail/support/index.html  tr/fluffytail/support/index.html
+// Fluffytail: Squirrel Adventure – its privacy policy, terms of use and support page, in the 34 languages of the game site.
+// English and Turkish are written here; the other 32 are translations of the English, one file each in
+// content/fluffytail-i18n/<code>.mjs (their words, date and the three pages). build.mjs calls writeFluffytail() and writes:
+//   fluffytail/privacy/index.html  tr/fluffytail/privacy/index.html  de/fluffytail/privacy/index.html …
+//   fluffytail/terms/index.html    tr/fluffytail/terms/index.html    de/fluffytail/terms/index.html …
+//   fluffytail/support/index.html  tr/fluffytail/support/index.html  de/fluffytail/support/index.html …
+//   (every language but English under /<code>/, lowercase: /zh-hans/fluffytail/privacy/)
 //   tr/fluffytail/index.html       a small page that sends the old Turkish address to /fluffytail/tr/
 // The game page itself (/fluffytail/ and /fluffytail/<lang>/ in 34 languages) is built from the game repo:
 // sincap/web (Astro), copied here by sincap/web/scripts/deploy-local.sh. Its icons live in /fluffytail/gen/.
@@ -28,6 +30,13 @@ const LANGS = [
   ['ky', 'Кыргызча'], ['tk', 'Türkmençe'], ['uz', 'Oʻzbekcha'],
 ];
 const langList = LANGS.map(([code, name]) => `<span lang="${code}">${name}</span>`).join(', ');
+// The languages of the game site (/fluffytail/<code>/), in the order above: English and Turkish here, the rest in
+// content/fluffytail-i18n/<code>.mjs. Arabic and Hebrew read right to left.
+const MORE = ['de', 'fr', 'es', 'it', 'pt', 'nl', 'pl', 'cs', 'sk', 'hu', 'ro', 'hr', 'sr', 'bg', 'el', 'ru', 'uk', 'sv', 'nb',
+  'da', 'fi', 'ar', 'he', 'hi', 'th', 'vi', 'id', 'ms', 'ja', 'ko', 'zh-Hans', 'zh-Hant'];
+const SITE_LANGS = ['en', 'tr', ...MORE];
+const RTL = new Set(['ar', 'he']);
+const more = Object.fromEntries(await Promise.all(MORE.map(async (c) => [c, (await import(`./fluffytail-i18n/${c}.mjs`)).default])));
 
 export const MARK_SVG = '<svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE7B3"/><stop offset="1" stop-color="#E39E3C"/></linearGradient></defs><path transform="translate(3 -2.3)" d="M41.723 16.552 A36 36 0 1 0 82.071 63.625 A31 31 0 0 1 41.723 16.552 Z" fill="url(#g)"/></svg>';
 
@@ -72,7 +81,7 @@ export const CSS = `
   h2 { font-weight: 600; font-size: clamp(24px, 3.4vw, 32px); line-height: 1.2; letter-spacing: -.5px; margin: 48px 0 14px; }
   h3 { font-weight: 600; font-size: 19px; margin: 26px 0 6px; }
   p, ul, ol { margin-top: 12px; }
-  ul, ol { padding-left: 1.3em; }
+  ul, ol { padding-inline-start: 1.3em; }
   li + li { margin-top: 6px; }
   .lead { margin-top: 18px; color: var(--muted); font-size: clamp(17px, 2vw, 20px); max-width: 34em; }
   .muted { color: var(--muted); }
@@ -123,7 +132,7 @@ const T = {
     locale: 'en_US', base: '', language: 'Language',
     game: 'Fluffytail: Squirrel Adventure', gameHtml: 'Fluffytail: <span class="serif">Squirrel Adventure</span>',
     skip: 'Skip to content', home: 'Moon Arc Works home', nav: { game: 'Game', privacy: 'Privacy', terms: 'Terms', support: 'Support' },
-    foot: { studio: 'Moon Arc Works', contact: 'Contact' },
+    foot: { studio: 'Moon Arc Works', contact: 'Contact', label: 'Footer' },
     pages: {
       game: {
         title: 'Fluffytail: Squirrel Adventure – a 3D adventure for kids | Moon Arc Works',
@@ -147,7 +156,7 @@ const T = {
     locale: 'tr_TR', base: '/tr', language: 'Dil',
     game: 'Fluffytail: Sincap Macerası', gameHtml: 'Fluffytail: <span class="serif">Sincap Macerası</span>',
     skip: 'İçeriğe geç', home: 'Moon Arc Works ana sayfa', nav: { game: 'Oyun', privacy: 'Gizlilik', terms: 'Koşullar', support: 'Destek' },
-    foot: { studio: 'Moon Arc Works', contact: 'İletişim' },
+    foot: { studio: 'Moon Arc Works', contact: 'İletişim', label: 'Alt bilgi' },
     pages: {
       game: {
         title: 'Fluffytail: Sincap Macerası – çocuklar için 3D macera | Moon Arc Works',
@@ -695,8 +704,16 @@ const supportBody = {
 
 const PAGES = { game: '/fluffytail/', privacy: '/fluffytail/privacy/', terms: '/fluffytail/terms/', support: '/fluffytail/support/' };
 const BODIES = { privacy: privacyBody, terms: termsBody, support: supportBody };
-// The game page is the Astro site: English at /fluffytail/, Turkish at /fluffytail/tr/.
-const urlFor = (lang, key) => (key === 'game' ? (lang === 'tr' ? '/fluffytail/tr/' : '/fluffytail/') : T[lang].base + PAGES[key]);
+for (const [code, m] of Object.entries(more)) {
+  T[code] = { ...m.t, base: `/${code.toLowerCase()}` };
+  UPDATED[code] = m.updated;
+  for (const key of Object.keys(BODIES)) BODIES[key][code] = m[key];
+}
+// What a translated page needs besides its links: the e-mail link, the heading icon, the date and the language list.
+const helpers = (lang) => ({ mail, MAIL, icon: KICKER_ICON, iso: UPDATED.iso, updated: UPDATED[lang], langList });
+// The game page is the Astro site: English at /fluffytail/, the others at /fluffytail/<code>/ (lowercase).
+const urlFor = (lang, key) => (key === 'game' ? (lang === 'en' ? '/fluffytail/' : `/fluffytail/${lang.toLowerCase()}/`) : T[lang].base + PAGES[key]);
+const NAME = Object.fromEntries(LANGS);
 const ICON = '/fluffytail/gen/icon';
 
 function jsonLd(lang, key) {
@@ -716,10 +733,10 @@ function page(lang, key) {
     label: t.language,
     flag: (country) => `/assets/flags/${country}.svg`,
     flags: { en: 'GB' },
-    langs: [{ code: 'en', name: 'English', href: urlFor('en', key) }, { code: 'tr', name: 'Türkçe', href: urlFor('tr', key) }],
+    langs: SITE_LANGS.map((code) => ({ code, name: NAME[code], href: urlFor(code, key) })),
   });
   return `<!doctype html>
-<html lang="${lang}">
+<html lang="${lang}"${RTL.has(lang) ? ' dir="rtl"' : ''}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -731,16 +748,14 @@ function page(lang, key) {
 <link rel="icon" href="${ICON}/favicon-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="${ICON}/apple-touch-icon.png">
 <link rel="canonical" href="${SITE}${urlFor(lang, key)}">
-<link rel="alternate" hreflang="en" href="${SITE}${urlFor('en', key)}">
-<link rel="alternate" hreflang="tr" href="${SITE}${urlFor('tr', key)}">
-<link rel="alternate" hreflang="x-default" href="${SITE}${urlFor('en', key)}">
+${SITE_LANGS.map((code) => `<link rel="alternate" hreflang="${code}" href="${SITE}${urlFor(code, key)}">\n`).join('')}<link rel="alternate" hreflang="x-default" href="${SITE}${urlFor('en', key)}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="${SITE}${urlFor(lang, key)}">
 <meta property="og:title" content="${meta.title.split(' | ')[0]}">
 <meta property="og:description" content="${meta.desc.replace(/"/g, '&quot;')}">
 <meta property="og:locale" content="${t.locale}">
 <meta property="og:site_name" content="Moon Arc Works">
-<meta property="og:image" content="${SITE}/fluffytail/gen/og/${lang}.jpg">
+<meta property="og:image" content="${SITE}/fluffytail/gen/og/${lang.toLowerCase()}.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -758,12 +773,12 @@ function page(lang, key) {
   </div>
 </header>
 <main id="main" class="wrap doc">
-${BODIES[key][lang](links)}
+${BODIES[key][lang](links, helpers(lang))}
 </main>
 <footer>
   <div class="wrap">
     <span>© 2026 Moon Arc Works</span>
-    <nav aria-label="${lang === 'tr' ? 'Alt bilgi' : 'Footer'}"><a href="${t.base}/">${t.foot.studio}</a><a href="${links.game}">${t.game}</a><a href="${links.privacy}">${t.nav.privacy}</a><a href="${links.terms}">${t.nav.terms}</a><a href="${links.support}">${t.nav.support}</a><a href="mailto:${MAIL}">${t.foot.contact}</a></nav>
+    <nav aria-label="${t.foot.label}"><a href="${t.base}/">${t.foot.studio}</a><a href="${links.game}">${t.game}</a><a href="${links.privacy}">${t.nav.privacy}</a><a href="${links.terms}">${t.nav.terms}</a><a href="${links.support}">${t.nav.support}</a><a href="mailto:${MAIL}">${t.foot.contact}</a></nav>
   </div>
 </footer>
 </body>
@@ -787,12 +802,13 @@ const redirect = (to) => `<!doctype html>
 </html>
 `;
 
-// Writes the six legal pages and the redirect, and returns the legal pages' sitemap entries as [url, {en, tr}] pairs.
+// Writes the legal pages (3 in each of the 34 languages) and the redirect, and returns the legal pages' sitemap
+// entries as [url, {en, tr, de, …}] pairs.
 export function writeFluffytail() {
   const entries = [];
   for (const key of ['privacy', 'terms', 'support']) {
-    const alt = { en: SITE + urlFor('en', key), tr: SITE + urlFor('tr', key) };
-    for (const lang of ['en', 'tr']) {
+    const alt = Object.fromEntries(SITE_LANGS.map((code) => [code, SITE + urlFor(code, key)]));
+    for (const lang of SITE_LANGS) {
       const file = path.join('.', urlFor(lang, key), 'index.html');
       fs.mkdirSync(path.dirname(file), { recursive: true });
       fs.writeFileSync(file, page(lang, key));
