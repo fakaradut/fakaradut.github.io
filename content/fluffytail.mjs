@@ -41,8 +41,8 @@ const more = Object.fromEntries(await Promise.all(MORE.map(async (c) => [c, (awa
 export const MARK_SVG = '<svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE7B3"/><stop offset="1" stop-color="#E39E3C"/></linearGradient></defs><path transform="translate(3 -2.3)" d="M41.723 16.552 A36 36 0 1 0 82.071 63.625 A31 31 0 0 1 41.723 16.552 Z" fill="url(#g)"/></svg>';
 
 export const CSS = `
-  @font-face { font-family: Sora; font-weight: 400; src: url(/assets/Sora-400.ttf) format('truetype'); font-display: swap; }
-  @font-face { font-family: Sora; font-weight: 600; src: url(/assets/Sora-600.ttf) format('truetype'); font-display: swap; }
+  @font-face { font-family: Sora; font-weight: 400; src: url(/assets/Sora-400.woff2) format('woff2'); font-display: swap; }
+  @font-face { font-family: Sora; font-weight: 600; src: url(/assets/Sora-600.woff2) format('woff2'); font-display: swap; }
   @font-face { font-family: Serif; font-style: italic; src: url(/assets/InstrumentSerif-Italic.woff2) format('woff2'); font-display: swap; }
   :root { --night: #070B1C; --night-2: #11183A; --ink: #EEF1FA; --muted: #A3ADCC; --line: rgba(238, 241, 250, .12);
     --gold: #F4C36A; --gold-light: #FFE7B3; --gold-dark: #E39E3C; --card: rgba(255, 255, 255, .035); }

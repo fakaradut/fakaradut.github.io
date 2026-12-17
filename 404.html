@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found – Moon Arc Works</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#070B1C">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+  @font-face { font-family: Sora; font-weight: 400; src: url(/assets/Sora-400.woff2) format('woff2'); font-display: swap; }
+  @font-face { font-family: Sora; font-weight: 600; src: url(/assets/Sora-600.woff2) format('woff2'); font-display: swap; }
+  html, body { margin: 0; min-height: 100%; }
+  body { min-height: 100vh; display: grid; place-items: center; background: #070B1C; color: #EEF1FA; font: 400 17px/1.6 Sora, system-ui, sans-serif; text-align: center; padding: 24px; box-sizing: border-box; }
+  img { width: 72px; height: 72px; }
+  h1 { font-weight: 600; font-size: 28px; margin: 20px 0 8px; }
+  p { margin: 0 0 28px; color: #98A2C3; }
+  a { display: inline-block; padding: 12px 22px; border-radius: 999px; background: #F4C36A; color: #070B1C; font-weight: 600; text-decoration: none; }
+  nav { margin-top: 28px; font-size: 15px; }
+  nav a { background: none; color: #98A2C3; padding: 6px 10px; font-weight: 400; text-decoration: underline; }
+</style>
+</head>
+<body>
+<main>
+  <img src="/assets/mark.svg" alt="Moon Arc Works" width="72" height="72">
+  <h1 id="t">Page not found</h1>
+  <p id="d">This page doesn't exist or has moved.</p>
+  <a id="home" href="/">Go to the home page</a>
+  <nav><a href="/airagain/">AirAgain</a> <a href="/fluffytail/">Fluffytail</a> <a href="/petiverse/">Petiverse</a></nav>
+</main>
+<script>
+// The page's language: the first language folder in the address (/de/…, /fluffytail/de/…), else the browser's.
+(function () {
+  var W = {
+    en: ['Page not found', "This page doesn't exist or has moved.", 'Go to the home page'],
+    tr: ['Sayfa bulunamadı', 'Bu sayfa yok ya da taşındı.', 'Ana sayfaya git'],
+    de: ['Seite nicht gefunden', 'Diese Seite gibt es nicht oder sie wurde verschoben.', 'Zur Startseite'],
+    fr: ['Page introuvable', "Cette page n'existe pas ou a été déplacée.", "Aller à l'accueil"],
+    es: ['Página no encontrada', 'Esta página no existe o se ha movido.', 'Ir a la página de inicio'],
+    it: ['Pagina non trovata', 'Questa pagina non esiste o è stata spostata.', 'Vai alla home'],
+    pt: ['Página não encontrada', 'Esta página não existe ou foi movida.', 'Ir para a página inicial'],
+    nl: ['Pagina niet gevonden', 'Deze pagina bestaat niet of is verplaatst.', 'Naar de startpagina'],
+    pl: ['Nie znaleziono strony', 'Ta strona nie istnieje lub została przeniesiona.', 'Przejdź do strony głównej'],
+    cs: ['Stránka nenalezena', 'Tato stránka neexistuje nebo byla přesunuta.', 'Přejít na úvodní stránku'],
+    sk: ['Stránka sa nenašla', 'Táto stránka neexistuje alebo bola presunutá.', 'Prejsť na úvodnú stránku'],
+    hu: ['Az oldal nem található', 'Ez az oldal nem létezik, vagy máshová került.', 'Ugrás a kezdőlapra'],
+    ro: ['Pagina nu a fost găsită', 'Această pagină nu există sau a fost mutată.', 'Mergi la pagina principală'],
+    hr: ['Stranica nije pronađena', 'Ova stranica ne postoji ili je premještena.', 'Idi na početnu stranicu'],
+    sr: ['Страница није пронађена', 'Ова страница не постоји или је премештена.', 'Иди на почетну страницу'],
+    bg: ['Страницата не е намерена', 'Тази страница не съществува или е преместена.', 'Към началната страница'],
+    el: ['Η σελίδα δεν βρέθηκε', 'Αυτή η σελίδα δεν υπάρχει ή έχει μετακινηθεί.', 'Μετάβαση στην αρχική σελίδα'],
+    ru: ['Страница не найдена', 'Этой страницы нет или она перемещена.', 'На главную'],
+    uk: ['Сторінку не знайдено', 'Цієї сторінки немає або її переміщено.', 'На головну'],
+    sv: ['Sidan hittades inte', 'Sidan finns inte eller har flyttats.', 'Till startsidan'],
+    nb: ['Fant ikke siden', 'Denne siden finnes ikke eller er flyttet.', 'Gå til forsiden'],
+    da: ['Siden blev ikke fundet', 'Siden findes ikke eller er flyttet.', 'Gå til forsiden'],
+    fi: ['Sivua ei löytynyt', 'Sivua ei ole olemassa tai se on siirretty.', 'Siirry etusivulle'],
+    ar: ['الصفحة غير موجودة', 'هذه الصفحة غير موجودة أو تم نقلها.', 'الانتقال إلى الصفحة الرئيسية'],
+    he: ['הדף לא נמצא', 'הדף הזה לא קיים או שהועבר.', 'לדף הבית'],
+    hi: ['पेज नहीं मिला', 'यह पेज मौजूद नहीं है या हटा दिया गया है।', 'होम पेज पर जाएँ'],
+    th: ['ไม่พบหน้านี้', 'ไม่มีหน้านี้หรือหน้านี้ถูกย้ายแล้ว', 'ไปที่หน้าแรก'],
+    vi: ['Không tìm thấy trang', 'Trang này không tồn tại hoặc đã được chuyển đi.', 'Về trang chủ'],
+    id: ['Halaman tidak ditemukan', 'Halaman ini tidak ada atau sudah dipindahkan.', 'Ke halaman utama'],
+    ms: ['Halaman tidak dijumpai', 'Halaman ini tidak wujud atau telah dialihkan.', 'Pergi ke halaman utama'],
+    ja: ['ページが見つかりません', 'このページは存在しないか、移動しました。', 'ホームページへ'],
+    ko: ['페이지를 찾을 수 없습니다', '이 페이지는 없거나 다른 곳으로 옮겨졌습니다.', '홈페이지로 이동'],
+    'zh-hans': ['找不到页面', '此页面不存在或已移动。', '前往首页'],
+    'zh-hant': ['找不到網頁', '此網頁不存在或已移動。', '前往首頁']
+  };
+  var parts = location.pathname.toLowerCase().split('/');
+  var code = parts[1] in W ? parts[1] : parts[2] in W ? parts[2] : '';
+  if (!code) {
+    var nav = (navigator.language || 'en').toLowerCase();
+    code = nav.indexOf('zh') === 0 ? (/tw|hk|hant/.test(nav) ? 'zh-hant' : 'zh-hans') : nav.split('-')[0];
+    if (nav.indexOf('no') === 0 || nav.indexOf('nn') === 0) code = 'nb';
+    if (!(code in W)) code = 'en';
+  }
+  var w = W[code], root = document.documentElement;
+  root.lang = code.replace('zh-hans', 'zh-Hans').replace('zh-hant', 'zh-Hant');
+  if (code === 'ar' || code === 'he') root.dir = 'rtl';
+  document.title = w[0] + ' – Moon Arc Works';
+  document.getElementById('t').textContent = w[0];
+  document.getElementById('d').textContent = w[1];
+  var home = document.getElementById('home');
+  home.textContent = w[2];
+  home.href = code === 'en' ? '/' : '/' + code + '/';
+})();
+</script>
+</body>
+</html>

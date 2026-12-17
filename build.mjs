@@ -73,6 +73,7 @@ function page(code) {
   html = once(html, /<meta property="og:url" content="[^"]*">/, `<meta property="og:url" content="${url}">`);
   html = once(html, /<meta property="og:locale" content="[^"]*">/, `<meta property="og:locale" content="${t.ogLocale}">`);
   html = once(html, /<meta property="og:description" content="[^"]*">/, `<meta property="og:description" content="${esc(t.ogDesc)}">`);
+  html = once(html, /<meta property="og:title" content="[^"]*">/, `<meta property="og:title" content="${esc(t.metaTitle)}">`);
   // The studio's description in the structured data (the Organization's, the only one with a description).
   html = once(html, /("@type":"Organization",[^}]*"description":)"(?:[^"\\]|\\.)*"/, (_, head) => `${head}${JSON.stringify(t.ogDesc)}`);
   html = html.replace(/<!--lm-->[\s\S]*?<!--\/lm-->/, () => menu(code));

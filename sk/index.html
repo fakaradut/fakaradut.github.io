@@ -45,10 +45,10 @@
 <link rel="alternate" hreflang="zh-Hans" href="https://moonarcworks.com/zh-hans/">
 <link rel="alternate" hreflang="zh-Hant" href="https://moonarcworks.com/zh-hant/">
 <link rel="alternate" hreflang="x-default" href="https://moonarcworks.com/">
-<link rel="preload" href="/assets/Sora-600.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="/assets/Sora-600.woff2" as="font" type="font/woff2" crossorigin>
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://moonarcworks.com/sk/">
-<meta property="og:title" content="Moon Arc Works">
+<meta property="og:title" content="Moon Arc Works – pokojné a užitočné mobilné aplikácie a hry">
 <meta property="og:locale" content="sk_SK">
 <meta property="og:site_name" content="Moon Arc Works">
 <meta property="og:description" content="Nezávislé štúdio, ktoré tvorí pokojné a užitočné mobilné aplikácie a hry.">
@@ -58,8 +58,8 @@
 <link rel="stylesheet" href="/assets/lang-menu.css">
 <script src="/assets/lang-menu.js" defer></script>
 <style>
-  @font-face { font-family: Sora; font-weight: 400; src: url(/assets/Sora-400.ttf) format('truetype'); font-display: swap; }
-  @font-face { font-family: Sora; font-weight: 600; src: url(/assets/Sora-600.ttf) format('truetype'); font-display: swap; }
+  @font-face { font-family: Sora; font-weight: 400; src: url(/assets/Sora-400.woff2) format('woff2'); font-display: swap; }
+  @font-face { font-family: Sora; font-weight: 600; src: url(/assets/Sora-600.woff2) format('woff2'); font-display: swap; }
   @font-face { font-family: Serif; font-style: italic; src: url(/assets/InstrumentSerif-Italic.woff2) format('woff2'); font-display: swap; }
 
   :root {
@@ -345,7 +345,7 @@
       <div>
         <div class="kicker" data-reveal data-i18n="ourApps">Naše aplikácie</div>
         <div class="app-head" data-reveal style="--d:1">
-          <img src="/assets/airagain-icon.png" data-i18n-alt="altAaIcon" alt="Ikona aplikácie AirAgain">
+          <img src="/assets/airagain-icon.webp" width="72" height="72" data-i18n-alt="altAaIcon" alt="Ikona aplikácie AirAgain">
           <div><h3 data-i18n="appName">AirAgain</h3><p data-i18n="appTag">Stop cigaretám a vape</p></div>
         </div>
         <div class="steps">
@@ -384,9 +384,9 @@
         <div class="phone aa" id="phone">
           <div class="screen">
             <div class="sbar" dir="ltr" aria-hidden="true"><span>9:41</span><svg viewBox="0 0 61 12"><g fill="currentColor"><rect x="0" y="7.5" width="3" height="4" rx="1"/><rect x="4.5" y="5.5" width="3" height="6" rx="1"/><rect x="9" y="3" width="3" height="8.5" rx="1"/><rect x="13.5" y=".5" width="3" height="11" rx="1"/><path d="M28.5 2.7c2.1 0 4 .8 5.5 2.1l1.1-1.1a9.4 9.4 0 0 0-6.6-2.6 9.4 9.4 0 0 0-6.6 2.6L23 4.8a7.8 7.8 0 0 1 5.5-2.1Zm0 3.2c1.2 0 2.3.4 3.2 1.2l1.1-1.1a6.3 6.3 0 0 0-8.6 0l1.1 1.1c.9-.8 2-1.2 3.2-1.2Zm0 3.2c-.4 0-.8.1-1.1.4l1.1 1.1 1.1-1.1c-.3-.3-.7-.4-1.1-.4Z"/><rect x="38.5" y=".5" width="20" height="11" rx="3.5" fill="none" stroke="currentColor" stroke-opacity=".4"/><rect x="40" y="2" width="17" height="8" rx="2.2"/><path d="M59.8 4v4c.7-.3 1.2-1.1 1.2-2s-.5-1.7-1.2-2Z" fill-opacity=".45"/></g></svg></div>
-            <img class="on" data-shot="home" data-i18n-alt="altAaHome" src="/airagain/shots/sk/home-dark.webp" alt="Hlavná obrazovka AirAgain: dni bez dymu a ušetrené peniaze">
-            <img data-shot="health" data-i18n-alt="altAaHealth" src="/airagain/shots/sk/health-dark.webp" alt="Obrazovka zdravia v AirAgain: ako sa telo zotavuje" loading="lazy">
-            <img data-shot="goals" data-i18n-alt="altAaGoals" src="/airagain/shots/sk/goals-dark.webp" alt="Obrazovka cieľov v AirAgain: šetrenie na odmenu" loading="lazy">
+            <img width="520" height="1130" class="on" data-shot="home" data-i18n-alt="altAaHome" src="/airagain/shots/sk/home-dark.webp" alt="Hlavná obrazovka AirAgain: dni bez dymu a ušetrené peniaze">
+            <img width="520" height="1130" data-shot="health" data-i18n-alt="altAaHealth" src="/airagain/shots/sk/health-dark.webp" alt="Obrazovka zdravia v AirAgain: ako sa telo zotavuje" loading="lazy">
+            <img width="520" height="1130" data-shot="goals" data-i18n-alt="altAaGoals" src="/airagain/shots/sk/goals-dark.webp" alt="Obrazovka cieľov v AirAgain: šetrenie na odmenu" loading="lazy">
           </div>
           <div class="float f1"><span data-i18n="smokeFree">Bez dymu</span><b id="clock">47d 05:23:02</b></div>
           <div class="float f2"><span data-i18n="cravings">Prekonané chute</span><b>14 ✓</b></div>
@@ -398,10 +398,10 @@
       <div class="stage">
         <div class="phone tablet">
           <div class="screen">
-            <img class="on" data-ft="01" data-i18n-alt="altFt01" src="/fluffytail/gen/shots/sk/01-1600.webp" alt="Fluffytail: zlaté údolie z výšky nad korunami stromov">
-            <img data-ft="02" data-i18n-alt="altFt02" src="/fluffytail/gen/shots/sk/02-1600.webp" alt="Fluffytail: veverička letí na vážke cez kruh" loading="lazy">
-            <img data-ft="05" data-i18n-alt="altFt05" src="/fluffytail/gen/shots/sk/05-1600.webp" alt="Fluffytail: za veveričkou priletí Snežná sova" loading="lazy">
-            <img data-ft="07" data-i18n-alt="altFt07" src="/fluffytail/gen/shots/sk/07-1600.webp" alt="Fluffytail: veverička na Mesiaci, na oblohe Zem" loading="lazy">
+            <img width="1600" height="739" class="on" data-ft="01" data-i18n-alt="altFt01" src="/fluffytail/gen/shots/sk/01-1600.webp" alt="Fluffytail: zlaté údolie z výšky nad korunami stromov">
+            <img width="1600" height="739" data-ft="02" data-i18n-alt="altFt02" src="/fluffytail/gen/shots/sk/02-1600.webp" alt="Fluffytail: veverička letí na vážke cez kruh" loading="lazy">
+            <img width="1600" height="739" data-ft="05" data-i18n-alt="altFt05" src="/fluffytail/gen/shots/sk/05-1600.webp" alt="Fluffytail: za veveričkou priletí Snežná sova" loading="lazy">
+            <img width="1600" height="739" data-ft="07" data-i18n-alt="altFt07" src="/fluffytail/gen/shots/sk/07-1600.webp" alt="Fluffytail: veverička na Mesiaci, na oblohe Zem" loading="lazy">
           </div>
           <div class="float f1"><span data-i18n="ftWorlds">Svety</span><b>5</b></div>
           <div class="float f2"><span data-i18n="ftLangs">Jazyky</span><b>39</b></div>
@@ -410,7 +410,7 @@
       <div>
         <div class="kicker" data-reveal data-i18n="ourGames">Naše hry</div>
         <div class="app-head" data-reveal style="--d:1">
-          <img src="/assets/fluffytail-icon.png" data-i18n-alt="altFtIcon" alt="Ikona hry Fluffytail">
+          <img src="/assets/fluffytail-icon.webp" width="72" height="72" data-i18n-alt="altFtIcon" alt="Ikona hry Fluffytail">
           <div><h3 data-i18n="ftShort">Fluffytail</h3><p data-i18n="ftSub">Odvážna veverička · pre deti vo veku 6–8 rokov</p></div>
         </div>
         <div class="steps">
@@ -436,7 +436,7 @@
           </div>
         </div>
         <div class="launch" data-reveal>
-          <div class="label" id="ft-when">V App Store od <b>17. decembra</b>. Čoskoro aj na Google Play.</div>
+          <div class="label" id="ft-when">Už teraz v App Store. Čoskoro aj na Google Play.</div>
           <div class="countdown" id="ft-countdown">
             <div><b>00</b><span data-i18n="days">dní</span></div>
             <div><b>00</b><span data-i18n="hours">hodín</span></div>
@@ -456,7 +456,7 @@
       <div>
         <div class="kicker" data-reveal data-i18n="pvKicker">Pre mačky, psov a ich ľudí</div>
         <div class="app-head" data-reveal style="--d:1">
-          <img src="/assets/petiverse-icon.png" data-i18n-alt="altPvIcon" alt="Ikona aplikácie Petiverse">
+          <img src="/assets/petiverse-icon.png" width="72" height="72" data-i18n-alt="altPvIcon" alt="Ikona aplikácie Petiverse">
           <div><h3>Petiverse</h3><p data-i18n="pvTag">Zdravotná karta, najbližší veterinár, súprava pre stratené zviera</p></div>
         </div>
         <div class="steps">
@@ -499,10 +499,10 @@
       <div class="stage">
         <div class="phone">
           <div class="screen">
-            <img class="on" data-pv="1" data-i18n-alt="altPv1" src="/assets/petiverse/sk/1.webp" alt="Petiverse: nadchádzajúce očkovania a pripomienky">
-            <img data-pv="2" data-i18n-alt="altPv2" src="/assets/petiverse/sk/2.webp" alt="Petiverse: veterinári a chovateľské potreby v okolí" loading="lazy">
-            <img data-pv="3" data-i18n-alt="altPv3" src="/assets/petiverse/sk/3.webp" alt="Petiverse: kontrola príznakov a vyhľadávanie jedovatých potravín" loading="lazy">
-            <img data-pv="4" data-i18n-alt="altPv4" src="/assets/petiverse/sk/4.webp" alt="Petiverse: súprava pre stratené zviera s QR známkou" loading="lazy">
+            <img width="540" height="1173" class="on" data-pv="1" data-i18n-alt="altPv1" src="/assets/petiverse/sk/1.webp" alt="Petiverse: nadchádzajúce očkovania a pripomienky">
+            <img width="540" height="1173" data-pv="2" data-i18n-alt="altPv2" src="/assets/petiverse/sk/2.webp" alt="Petiverse: veterinári a chovateľské potreby v okolí" loading="lazy">
+            <img width="540" height="1173" data-pv="3" data-i18n-alt="altPv3" src="/assets/petiverse/sk/3.webp" alt="Petiverse: kontrola príznakov a vyhľadávanie jedovatých potravín" loading="lazy">
+            <img width="540" height="1173" data-pv="4" data-i18n-alt="altPv4" src="/assets/petiverse/sk/4.webp" alt="Petiverse: súprava pre stratené zviera s QR známkou" loading="lazy">
           </div>
           <div class="float f1"><span data-i18n="pvCard">Očkovací preukaz</span><b>4/4 ✓</b></div>
           <div class="float f2"><span data-i18n="ftLangs">Jazyky</span><b>34</b></div>
